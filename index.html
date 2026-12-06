@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mr.Barber — барбершоп для всей семьи · демо-макет ESPADA</title>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121216;--bg2:#1b1b21;--card:#202027;--line:#2e2e37;--brass:#C9A15A;--brass2:#e2c27f;--ink:#f3efe7;--mute:#a19c92;--r:20px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.demo{background:var(--brass);color:#1a1408;font-size:13px;text-align:center;padding:8px 14px;font-weight:600}.demo a{font-weight:800}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.disp{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.01em;line-height:.92}
+header{position:sticky;top:0;z-index:20;background:rgba(18,18,22,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-size:30px;text-decoration:none}.logo span{color:var(--brass)}
+.links{display:flex;gap:26px;font-size:14px;font-weight:600}.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:800 15px Manrope;border-radius:12px;padding:15px 24px;text-decoration:none;transition:transform .2s,background .2s}
+.btn:active{transform:scale(.97)}.btn-gold{background:var(--brass);color:#16120a}.btn-gold:hover{background:var(--brass2)}
+.btn-line{border:1.5px solid var(--line);color:var(--ink);background:transparent}.btn-line:hover{border-color:var(--brass)}
+.btn-sm{padding:10px 16px;font-size:14px}
+.hero{position:relative;min-height:88vh;display:flex;align-items:end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.45) saturate(.9)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,18,22,.1) 30%,var(--bg) 96%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:64px;width:100%}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(201,161,90,.5);color:var(--brass2);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:rgba(0,0,0,.3)}
+h1{font-size:clamp(64px,10vw,150px);margin:18px 0 14px}h1 span{color:var(--brass)}
+.lead{font-size:19px;color:#d6d0c4;max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}
+.facts{display:flex;gap:34px;flex-wrap:wrap}.facts b{display:block;font:900 40px "Big Shoulders Display";color:var(--brass)}.facts span{font-size:13px;color:var(--mute)}
+section{padding:80px 0}
+.kicker{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass);font-weight:800}
+h2{font-size:clamp(46px,6vw,84px);margin:10px 0 14px}.sub{color:var(--mute);max-width:560px}
+.family{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.family .ph{position:relative}.family .ph img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%}
+.family .ph .stick{position:absolute;right:-14px;bottom:28px;background:var(--brass);color:#16120a;border-radius:16px;padding:16px 18px;font-weight:800;max-width:230px;transform:rotate(-2deg)}
+.list{display:grid;gap:12px;margin:22px 0}
+.list div{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.list i{font-style:normal;color:var(--brass);font-weight:900}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.price{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;transition:border-color .2s}
+.price:hover{border-color:var(--brass)}.price b{display:block}.price small{color:var(--mute);font-size:13px}
+.price .v{font:900 30px "Big Shoulders Display";color:var(--brass);white-space:nowrap}
+.price.hot{border-color:var(--brass);background:linear-gradient(135deg,#2a2418,#202027)}
+.masters{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:26px}
+.m{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;text-align:center}
+.av{width:76px;height:76px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font:900 32px "Big Shoulders Display";color:#16120a;background:linear-gradient(135deg,var(--brass2),var(--brass))}
+.m b{display:block}.m small{color:var(--mute);font-size:13px}
+.book{background:var(--bg2);border:1px solid var(--line);border-radius:28px;padding:40px;display:grid;grid-template-columns:1.3fr 1fr;gap:36px}
+.step-t{font-weight:800;margin:18px 0 10px;font-size:15px}.step-t span{color:var(--brass)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{background:var(--card);border:1.5px solid var(--line);color:var(--ink);border-radius:12px;padding:10px 14px;font:700 14px Manrope;cursor:pointer}
+.opts button.on{border-color:var(--brass);background:rgba(201,161,90,.14);color:var(--brass2)}
+.opts button:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.ticket{background:var(--ink);color:#16120a;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px;align-self:start}
+.ticket .row{display:flex;justify-content:space-between;border-bottom:1px dashed #cfc7b8;padding-bottom:9px;font-size:15px}
+.ticket .sum{font:900 46px "Big Shoulders Display"}
+.ticket .note{font-size:12px;color:#6b655b}
+.ticket .btn-gold{background:#16120a;color:var(--brass2)}
+.reviews{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.rev .s{color:var(--brass);letter-spacing:2px}.rev q{display:block;margin:10px 0;font-size:15px;quotes:"«" "»"}.rev small{color:var(--mute)}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-top:26px}.gallery img{border-radius:16px;width:100%;height:280px;object-fit:cover}
+.visit{display:grid;grid-template-columns:1fr 1.3fr;gap:24px}
+.visit .info{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;gap:14px}
+.visit iframe{width:100%;min-height:340px;height:100%;border:0;border-radius:var(--r);filter:invert(.9) hue-rotate(180deg) saturate(.6)}
+footer{padding:34px 0 110px;text-align:center;font-size:13px;color:var(--mute)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;background:#25D366;color:#fff;border-radius:999px;padding:14px 20px;font-weight:800;text-decoration:none;box-shadow:0 14px 30px -10px rgba(37,211,102,.6)}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.js .rv.in{opacity:1;transform:none}
+@media(max-width:900px){.links{display:none}.family,.book,.visit{grid-template-columns:1fr}.prices{grid-template-columns:1fr}
+ .masters{grid-template-columns:repeat(2,1fr)}.reviews{grid-template-columns:1fr 1fr}.book{padding:24px 18px}
+ .gallery{grid-template-columns:1fr 1fr}.gallery img:first-child{grid-column:1/-1}.gallery img{height:190px}section{padding:56px 0}
+ .family .ph .stick{right:10px}.hero{min-height:82vh}}
+@media(max-width:520px){.reviews{grid-template-columns:1fr}.nav .btn{display:none}.facts{gap:22px}}
+</style>
+</head>
+<body>
+<div class="demo">Демо-макет сайта от веб-студии ESPADA для Mr.Barber. Цены и расписание условные — <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a></div>
+<header><div class="wrap nav">
+  <a class="logo disp" href="#">Mr.<span>Barber</span></a>
+  <nav class="links"><a href="#family">Для всей семьи</a><a href="#prices">Цены</a><a href="#masters">Мастера</a><a href="#book">Запись</a><a href="#visit">Адрес</a></nav>
+  <a class="btn btn-gold btn-sm" href="#book">Записаться</a>
+</div></header>
+
+<section class="hero" style="padding:0">
+  <img src="img/hero.jpg" alt="Интерьер барбершопа">
+  <div class="wrap rv">
+    <span class="pill">★ 4.7 · 180 отзывов на Google Картах</span>
+    <h1 class="disp">Барбершоп<br>для <span>всей семьи</span></h1>
+    <p class="lead">Стрижём отцов, сыновей и даже самых неусидчивых малышей. Борода, брови, уход — в 11-м микрорайоне. Чай и кофе, пока ждёте.</p>
+    <div class="cta"><a class="btn btn-gold" href="#book">Записаться онлайн</a><a class="btn btn-line" href="#prices">Цены</a></div>
+    <div class="facts"><div><b>2 в 1</b><span>папа и сын в одно время</span></div><div><b>5+</b><span>мастеров</span></div><div><b>24/7</b><span>онлайн-запись</span></div></div>
+  </div>
+</section>
+
+<section id="family"><div class="wrap family">
+  <div class="ph rv"><img src="img/kid.jpg" alt="Детская стрижка"><div class="stick">«Единственное место, где сын готов терпеть стрижку» — отзыв мамы</div></div>
+  <div class="rv">
+    <div class="kicker">Наша фишка</div>
+    <h2 class="disp">Папа + сын.<br>Одно время.</h2>
+    <p class="sub">Больше половины наших отзывов — про детей. Поэтому сделали комплекс: два мастера стригут вас и ребёнка одновременно, без очереди и ожидания.</p>
+    <div class="list">
+      <div><i>01</i><span>Мастера, которые умеют работать с детьми: без слёз и капризов</span></div>
+      <div><i>02</i><span>Чай и кофе для родителей, хорошая музыка и спокойная атмосфера</span></div>
+      <div><i>03</i><span>Одна запись — два мастера в одно время</span></div>
+    </div>
+    <a class="btn btn-gold" href="#book" onclick="pick('svc',3)">Записать папу и сына</a>
+  </div>
+</div></section>
+
+<section id="prices" style="background:var(--bg2)"><div class="wrap">
+  <div class="rv"><div class="kicker">Услуги</div><h2 class="disp">Цены без сюрпризов</h2><p class="sub">Цена на сайте — цена в кресле. Нажмите на услугу, чтобы записаться.</p></div>
+  <div class="prices" id="priceList"></div>
+</div></section>
+
+<section id="masters"><div class="wrap">
+  <div class="rv"><div class="kicker">Команда</div><h2 class="disp">Мастера</h2><p class="sub">Имена — из отзывов наших клиентов. Фото мастеров добавим ваши.</p></div>
+  <div class="masters" id="mList"></div>
+</div></section>
+
+<section id="book"><div class="wrap">
+  <div class="book rv">
+    <div>
+      <div class="kicker">Онлайн-запись</div>
+      <h2 class="disp" style="font-size:clamp(40px,5vw,64px)">Запишитесь за 30 секунд</h2>
+      <p class="sub">Без звонков и переписки. Заявка уходит администратору в WhatsApp.</p>
+      <div class="step-t"><span>1.</span> Услуга</div><div class="opts" id="svc"></div>
+      <div class="step-t"><span>2.</span> Мастер</div><div class="opts" id="mst"></div>
+      <div class="step-t"><span>3.</span> День</div><div class="opts" id="day"></div>
+      <div class="step-t"><span>4.</span> Время</div><div class="opts" id="tm"></div>
+    </div>
+    <div class="ticket">
+      <div class="row"><span>Услуга</span><b id="tSvc">—</b></div>
+      <div class="row"><span>Мастер</span><b id="tM">—</b></div>
+      <div class="row"><span>Когда</span><b id="tW">—</b></div>
+      <div><span class="note">Стоимость</span><div class="sum" id="tSum">—</div></div>
+      <a class="btn btn-gold" id="send">Записаться в WhatsApp</a>
+      <span class="note">Демо: занятые часы и цены условные.</span>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="rv"><div class="kicker">Отзывы с Google Карт</div><h2 class="disp">Нам доверяют семьи</h2></div>
+  <div class="reviews">
+    <div class="rev rv"><div class="s">★★★★★</div><q>Из всех, куда водила сына, это единственное место, где он готов терпеть процесс стрижки 😂</q><small>Отзыв на Google Картах</small></div>
+    <div class="rev rv"><div class="s">★★★★★</div><q>Всегда предлагает чай, кофе, играет хорошая музыка. Муж и сын стригутся только тут.</q><small>Отзыв на Google Картах</small></div>
+    <div class="rev rv"><div class="s">★★★★★</div><q>Один из лучших барбершопов в городе. Всегда отлично и качественно подстригут.</q><small>Отзыв на Google Картах</small></div>
+    <div class="rev rv"><div class="s">★★★★★</div><q>Вся семья осталась довольна результатом работы мастера Марата!</q><small>Отзыв на Google Картах</small></div>
+  </div>
+  <div class="gallery rv"><img src="img/interior.jpg" alt="Интерьер"><img src="img/cut.jpg" alt="Стрижка"><img src="img/beard.jpg" alt="Борода"></div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap visit">
+  <div class="info rv">
+    <div class="kicker">Как нас найти</div>
+    <h2 class="disp" style="font-size:56px">мкр. 11, 4</h2>
+    <p class="sub">Алматы. Приходите всей семьёй — запишем вас и ребёнка на одно время.</p>
+    <p><b>+7 705 307 54 44</b></p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-gold" href="#book">Записаться</a><a class="btn btn-line" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Mr.Barber+микрорайон+11+4+Алматы">Маршрут</a></div>
+  </div>
+  <iframe class="rv" loading="lazy" title="Карта" src="https://www.google.com/maps?q=Mr.Barber%2C%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2011%204%2C%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B&output=embed"></iframe>
+</div></section>
+
+<footer>© Mr.Barber · Алматы<br>Демо-макет: веб-студия <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a> · фото Unsplash · цены условные</footer>
+<a class="fab" id="fab">💬 WhatsApp</a>
+
+<script>
+const WA='77053075444',wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,fmt=n=>n.toLocaleString('ru-RU')+' ₸';
+fab.href=wa('Здравствуйте! Хочу записаться на стрижку');fab.target='_blank';
+const S=[{n:'Мужская стрижка',d:'Консультация, мытьё, укладка',p:6000},{n:'Детская стрижка',d:'До 12 лет, без слёз и спешки',p:4000},
+ {n:'Борода',d:'Моделирование и горячее полотенце',p:3500},{n:'Папа + сын',d:'Два мастера одновременно',p:9000,hot:1},
+ {n:'Стрижка + борода',d:'Полный образ за один визит',p:8500},{n:'Брови и чёрная маска',d:'Коррекция и уход за кожей',p:3000}];
+const M=[['Даурен','топ-барбер'],['Марат','барбер'],['Виктория','барбер'],['Томирис','детский мастер'],['Руслан','барбер']];
+priceList.innerHTML=S.map((s,i)=>`<a class="price ${s.hot?'hot':''} rv" href="#book" onclick="pick('svc',${i})"><div><b>${s.n}${s.hot?' 🔥':''}</b><small>${s.d}</small></div><span class="v">${fmt(s.p)}</span></a>`).join('');
+mList.innerHTML=M.map(m=>`<div class="m rv"><div class="av">${m[0][0]}</div><b>${m[0]}</b><small>${m[1]}</small></div>`).join('');
+const days=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i);return d});
+const dl=d=>(d.toDateString()===new Date().toDateString()?'Сегодня':d.toLocaleDateString('ru-RU',{weekday:'short',day:'numeric',month:'short'}));
+const times=['10:00','11:00','12:00','13:00','14:00','15:00','16:00','17:00','18:00','19:00','20:00'];
+const st={svc:0,mst:0,day:0,tm:-1};
+function busy(t){return ((st.day*7+st.mst*3+t)%4)===0}
+function draw(){
+ svc.innerHTML=S.map((s,i)=>`<button class="${i===st.svc?'on':''}" onclick="pick('svc',${i})">${s.n}</button>`).join('');
+ mst.innerHTML=['Любой',...M.map(m=>m[0])].map((m,i)=>`<button class="${i===st.mst?'on':''}" onclick="pick('mst',${i})">${m}</button>`).join('');
+ day.innerHTML=days.map((d,i)=>`<button class="${i===st.day?'on':''}" onclick="pick('day',${i})">${dl(d)}</button>`).join('');
+ tm.innerHTML=times.map((t,i)=>`<button ${busy(i)?'disabled':''} class="${i===st.tm?'on':''}" onclick="pick('tm',${i})">${t}</button>`).join('');
+ const s=S[st.svc],m=st.mst?M[st.mst-1][0]:'Любой',w=st.tm>=0?`${dl(days[st.day])}, ${times[st.tm]}`:'выберите время';
+ tSvc.textContent=s.n;tM.textContent=m;tW.textContent=w;tSum.textContent=fmt(s.p);
+ send.href=wa(`Здравствуйте! Хочу записаться: ${s.n}, мастер — ${m}, ${w}.`);send.target='_blank';
+}
+function pick(k,v){st[k]=v;if(k!=='tm'&&busy(st.tm))st.tm=-1;draw()}
+draw();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
